@@ -1,4 +1,4 @@
-!`<img src="https://image.ibb.co/c02wLn/Capture.png"></img>`
+!<img src="https://image.ibb.co/c02wLn/Capture.png"></img>
 Welcome to the Login-Template-for-Java-Applications wiki!!
 
 [Screenshots](https://image.ibb.co/c02wLn/Capture.png)
